@@ -1,0 +1,83 @@
+# Client Configuration
+
+* When a BCLD image is written to a USB, a file called `bcld.cfg` is generated.
+* Check [Tools](./Tools) to see how to write the BCLD-USB image to a USB device.
+* This file can be used to configure BCLD.
+* Below is a set of BCLD and kernel parameters which may be useful for your system.
+
+## BCLD Parameters
+* BCLD Parameters are custom made for BCLD, often because they are very popular settings.
+* If certain settings and customizations or new features are popular or highly requested, new BCLD parameters may be added in the future.
+
+### GENERAL
+
+| PARAMETER           | EXPLANATION         | TYPE  | VOORBEELD / DEFAULT     |
+| ------------------- | ------------------- |:-----:| ----------------------- |
+| bcld.afname.mouse   | Bigger mouse cursor | *BIT* | **0**, 1                |
+| bcld.afname.url     | Web site target     | *URL* | https://www.google.com/ |
+| bcld.afname.verbose | Increase verbosity  | *BIT* | **0**, 1                |
+
+### DISPLAY
+
+| PARAMETER                 | EXPLANATION          | TYPE         | VOORBEELD / DEFAULT                                                                                              |
+| ------------------------- | -------------------- |:------------:| ---------------------------------------------------------------------------------------------------------------- |
+| bcld.display.brightness   | Brightness           | *PERCENTAGE* | 10 - **100**                                                                                                     |
+| bcld.display.preset       | Dimensional presets: | *PRESET*     | - 4K (UHDTV met HDPI)<br/> - 1080p (Full HD)<br/> - HD+ (1600×900)<br/> - 768p (1368x768)<br/> - XGA (1280x1024) |
+| bcld.display.resolution   | Resolution           | *RESOLUTION* | 1280x1024, 1368x768, 1600×900, 1920x1080                                                                         |
+| bcld.display.rotate       | Rotation             | *STRING*     | left, right, **normal**, inverted                                                                                |
+| bcld.display.scale_factor | Scaling              | *PERCENTAGE* | 10 - 200, **100**                                                                                                |
+
+### AUDIO
+
+| PARAMETER                        | EXPLANATION                 | TYPE           | VOORBEELD / DEFAULT |
+| -------------------------------- | --------------------------- |:--------------:| ------------------- |
+| bcld.audio.alsa_port             | Port Name                   | *PERCENTAGE*   | 10 - **100**        |
+| bcld.audio.alsa_sink             | Sink Name                   | *PERCENTAGE*   | 10 - **150**        |
+| bcld.audio.default_playback_vol  | Output Volume               | *PERCENTAGE*   | 10 - 250, **100**   |
+| bcld.audio.default_recording_vol | Recording Volume            | *PERCENTAGE*   | 10 - **150**        |
+| bcld.audio.default_sink          | Default audio output device | *DEVICE INDEX* | 1, 2, ...           |
+| bcld.audio.default_source        | Default audio input device  | *DEVICE INDEX* | 1, 2, ...           |
+| bcld.audio.restore               | Set ALSA Restore            | *BIT*          | **0**, 1            |
+| bcld.audio.sound_check           | Enable BCLD Sound Check     | *BIT*          | **0**, 1            |
+| bcld.audio.use_combined_sink     | Combined audio devices      | *BIT*          | **0**, 1            |
+
+### NETWORK
+
+| PARAMETER              | EXPLANATION                      | TYPE                    | VOORBEELD / DEFAULT          |
+| ---------------------- | -------------------------------- |:-----------------------:| ---------------------------- |
+| bcld.default.interface | Standard network adapter         | *INTERFACE*             | enp0s1                       |
+| bcld.network.check   | Test afname URL     | *BIT* | 0, **1**                |
+| bcld.wifi.eap.auth     | Wi-Fi EAP authentication method  | *AUTHENTICATION METHOD* | mschap, **mschapv2**         |
+| bcld.wifi.eap.method   | Wi-Fi EAP method                 | *EAP METHOD*            | tls, ttls                    |
+| bcld.wifi.eap.user     | Wi-Fi user (with domain) for EAP | *BASE64 USER[@DOMAIN]*  | john, john@school.edu        |
+| bcld.wifi.eap.password | Wi-Fi password for EAP           | *BASE64 PASSWORD*       | bm90aGluZ2J1dHVzY2hpY2tlbnMK |
+| bcld.wifi.psk          | Wi-Fi password                   | *BASE64 STRING*         | bm90aGluZ2J1dHVzY2hpY2tlbnMK |
+| bcld.wifi.ssid         | Wi-Fi name                       | *BASE64 SSID*           | RG9udFRyeWl0QW5ha2luCg==     |
+| bcld.wol.disable       | Wake-on-LAN                      | *BIT*                   | **0**, 1                     |
+| bcld.wwan.enable       | 4G, 5G, LTE                      | *BIT*                   | **0**, 1                     |
+
+## KERNEL
+* Kernel parameters have nothing to do with BCLD and are part of the Linux kernel.
+* These parameters will always work, on any linux system.
+* They may be able to fix or prevent some issues while using BCLD.
+
+| PARAMETER                  | EXPLANATION                                                                      | TYPE            | VOORBEELD / DEFAULT                               |
+| -------------------------- | -------------------------------------------------------------------------------- |:---------------:| ------------------------------------------------- |
+| acpi                       | Advanced Configuration and Power Interface                                       | *SWITCH*        | **on**, off, noirq                                |
+| acpi_backlight             | Advanced Configuration and Power Interface (ACPI) backlight control              | *KERNEL PARAM*  | **native**, <u>vendor</u>, vendor_xbacklight_+100 |
+| acpi_osi                   |                                                                                  |                 | ~                                                 |
+| dis_ucode_ldr              | Disable CPU microcode loader during boot                                         | *KERNEL PARAM*  | ~                                                 |
+| ip                         | IP kernel autoconfiguration.<br/>On by default.<br/>                             | *KERNEL PARAM*  | none, off, <u>dhcp</u>                                   |
+| ipv6.disable               | Disable IPv6 networking                                                          | *BIT*           | **0**, 1                                          |
+| intremap                   | Disabled interrupt remapping and might fix a hanging boot                        | *KERNEL PARAM*  | nosid                                             |
+| loglevel                   | Set the log level manually                                                       | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
+| noapic                     | Disables Advanced Programmable Interrupt Controller and might fix a hanging boot | KERNEL PARAM    | ~                                                 |
+| nomodeset                  | Instruction to leave the kernel's mode setting to the firmware                   | *KERNEL PARAM*  | nomodeset                                         |
+| nouveau.modeset            | Allows kernel from loading video driver                                          | *BIT*           | 0, **1**                                          |
+| pci                        | Kernel PCI config                                                                | *KERNEL PARAM*  | noaer                                             |
+| rd.udev.log_priority       | Set log level for Udev                                                           | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
+| <s>snd_hda_intel.dmic_detect</s> (DEPRECATED)  | <s>Enables integrated microphone detection to force audio</s>                           | <s>*BIT*</s>           | <s>0, **1**</s>                                          |
+| snd_intel_dspcfg.dsp_driver  | Intel DSP driver configuration                           | *BIT*           | 0, <u>1</u>, 2, <u>3</u> |
+| systemd.show_status        | Control the display of systemd service status messages during the boot process   | *KERNEL PARAM*  | **yes**, no, <u>auto</u>                          |
+| video.use_native_backlight | Similar to `acpi_backlight=native`                                               | *CONFIGURATION* | **0**, 1                                          |
+
