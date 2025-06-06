@@ -11,12 +11,18 @@
 
 ### GENERAL
 
-| PARAMETER           | EXPLANATION         | TYPE    | VOORBEELD / DEFAULT     |
-| ------------------- | ------------------- |:-------:| ----------------------- |
-| bcld.afname.mouse   | Bigger mouse cursor | *BIT*   | **0**, 1                |
-| bcld.afname.url     | Web site target     | *URL*   | https://www.google.com/ |
-| bcld.afname.verbose | Increase verbosity  | *BIT*   | **0**, 1                |
-| bcld.afname.restart | Restart client      | *HOURS* | 4, 8, 16                |
+| PARAMETER            | EXPLANATION         | TYPE    | VOORBEELD / DEFAULT                     |
+| -------------------- | ------------------- |:-------:| --------------------------------------- |
+| bcld.afname.mouse    | Bigger mouse cursor | *BIT*   | **0**, 1                                |
+| bcld.afname.url      | Web site target     | *URL*   | https://www.google.com/                 |
+| bcld.afname.verbose  | Increase verbosity  | *BIT*   | **0**, 1                                |
+| bcld.afname.restart* | Restart client      | *TIME (24h)*, *+MINUTES* | 15:30, 02:00, +180, +300  |
+
+> *bcld.afname.restart:* This will create a *boot loop:* BCLD will restart, but if the parameter remains, it will continue restarting.
+
+> *TIME:* always restart at this time
+
+> *+MINUTES:* restart every *+MINUTES*
 
 ### DISPLAY
 
