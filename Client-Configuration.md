@@ -24,6 +24,8 @@
 
 > *+MINUTES:* restart every *+MINUTES*
 
+> **IMPORTANT:** Make sure the system clock is set correctly for this feature to work properly!
+
 ### DISPLAY
 
 | PARAMETER                 | EXPLANATION          | TYPE         | VOORBEELD / DEFAULT                                                                                              |
