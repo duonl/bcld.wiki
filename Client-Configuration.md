@@ -11,18 +11,21 @@
 
 ### GENERAL
 
-| PARAMETER            | EXPLANATION         | TYPE    | VOORBEELD / DEFAULT                     |
-| -------------------- | ------------------- |:-------:| --------------------------------------- |
-| bcld.afname.mouse    | Bigger mouse cursor | *BIT*   | **0**, 1                                |
-| bcld.afname.url      | Web site target     | *URL*   | https://www.google.com/                 |
-| bcld.afname.verbose  | Increase verbosity  | *BIT*   | **0**, 1                                |
-| bcld.afname.restart* | Restart client      | *TIME (24h)*, *+MINUTES* | 15:30, 02:00, +180, +300  |
+| PARAMETER             | EXPLANATION          | TYPE                     | VOORBEELD / DEFAULT                         |
+| --------------------- | -------------------- |:------------------------:| ------------------------------------------- |
+| bcld.afname.mouse     | Bigger mouse cursor  | *BIT*                    | **0**, 1                                    |
+| bcld.afname.url       | Web site target      | *URL*                    | https://www.google.com/                     |
+| bcld.afname.verbose   | Increase verbosity   | *BIT*                    | **0**, 1                                    |
+| bcld.afname.restart*  | Restart BCLD client  | *TIME (24h)*, *+MINUTES* | 15:30, 02:00, +180, +300                    |
+| bcld.afname.shutdown* | Shutdown BCLD client | *TIME (24h)*, *+MINUTES* | 15:30, 02:00, +180, +300                    |
 
 > *bcld.afname.restart:* This will create a *boot loop:* BCLD will restart, but if the parameter remains, it will continue restarting.
 
 > *TIME:* always restart at this time
 
 > *+MINUTES:* restart every *+MINUTES*
+
+> *bcld.afname.shutdown:* This feature has the same notation as `bcld.afname.restart`, minus the boot loop.
 
 > **IMPORTANT:** Make sure the system clock is set correctly for this feature to work properly!
 
