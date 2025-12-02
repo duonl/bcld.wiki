@@ -78,23 +78,26 @@
 * These parameters will always work, on any linux system.
 * They may be able to fix or prevent some issues while using BCLD.
 
-| PARAMETER                  | EXPLANATION                                                                      | TYPE            | VOORBEELD / DEFAULT                               |
-| -------------------------- | -------------------------------------------------------------------------------- |:---------------:| ------------------------------------------------- |
-| acpi                       | Advanced Configuration and Power Interface                                       | *SWITCH*        | **on**, off, noirq                                |
-| acpi_backlight             | Advanced Configuration and Power Interface (ACPI) backlight control              | *KERNEL PARAM*  | **native**, <u>vendor</u>, vendor_xbacklight_+100 |
-| acpi_osi                   |                                                                                  |                 | ~                                                 |
-| dis_ucode_ldr              | Disable CPU microcode loader during boot                                         | *KERNEL PARAM*  | ~                                                 |
-| ip                         | IP kernel autoconfiguration.<br/>On by default.<br/>                             | *KERNEL PARAM*  | none, off, <u>dhcp</u>                                   |
-| ipv6.disable               | Disable IPv6 networking                                                          | *BIT*           | **0**, 1                                          |
-| intremap                   | Disabled interrupt remapping and might fix a hanging boot                        | *KERNEL PARAM*  | nosid                                             |
-| loglevel                   | Set the log level manually                                                       | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
-| noapic                     | Disables Advanced Programmable Interrupt Controller and might fix a hanging boot | KERNEL PARAM    | ~                                                 |
-| nomodeset                  | Instruction to leave the kernel's mode setting to the firmware                   | *KERNEL PARAM*  | nomodeset                                         |
-| nouveau.modeset            | Allows kernel from loading video driver                                          | *BIT*           | 0, **1**                                          |
-| pci                        | Kernel PCI config                                                                | *KERNEL PARAM*  | noaer                                             |
-| rd.udev.log_priority       | Set log level for Udev                                                           | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
-| <s>snd_hda_intel.dmic_detect</s> (DEPRECATED)  | <s>Enables integrated microphone detection to force audio</s>                           | <s>*BIT*</s>           | <s>0, **1**</s>                                          |
-| snd_intel_dspcfg.dsp_driver  | Intel DSP driver configuration                           | *BIT*           | 0, <u>1</u>, 2, <u>3</u> |
-| systemd.show_status        | Control the display of systemd service status messages during the boot process   | *KERNEL PARAM*  | **yes**, no, <u>auto</u>                          |
-| video.use_native_backlight | Similar to `acpi_backlight=native`                                               | *CONFIGURATION* | **0**, 1                                          |
+| PARAMETER                                     | EXPLANATION                                                                                    | TYPE            | VOORBEELD / DEFAULT                               |
+| --------------------------------------------- | ---------------------------------------------------------------------------------------------- |:---------------:| ------------------------------------------------- |
+| acpi                                          | Advanced Configuration and Power Interface                                                     | *SWITCH*        | **on**, off, noirq                                |
+| acpi_backlight                                | Advanced Configuration and Power Interface (ACPI) backlight control                            | *KERNEL PARAM*  | **native**, <u>vendor</u>, vendor_xbacklight_+100 |
+| acpi_osi                                      |                                                                                                |                 | ~                                                 |
+| dis_ucode_ldr                                 | Disable CPU microcode loader during boot                                                       | *KERNEL PARAM*  | ~                                                 |
+| i915.enable_dc                                | Disable Display Clock on i915 systems (like HP)                                                | *BIT*           | 0, **1**                                          |
+| i915.enable_psr                               | Disable Panel Self Refresh on i915 systems (like HP)                                           | *BIT*           | 0, **1**                                          |
+| ip                                            | IP kernel autoconfiguration.<br/>On by default.<br/>                                           | *KERNEL PARAM*  | none, off, <u>dhcp</u>                            |
+| ipv6.disable                                  | Disable IPv6 networking                                                                        | *BIT*           | **0**, 1                                          |
+| intel_iommu                                   | Disables Input-Output Memory Management Unit only on the integrated GPU to fix hardware issues | *KERNEL PARAM*  | igfx_off                                          |
+| intremap                                      | Disabled interrupt remapping and might fix a hanging boot                                      | *KERNEL PARAM*  | nosid                                             |
+| loglevel                                      | Set the log level manually                                                                     | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
+| noapic                                        | Disables Advanced Programmable Interrupt Controller and might fix a hanging boot               | KERNEL PARAM    | ~                                                 |
+| nomodeset                                     | Instruction to leave the kernel's mode setting to the firmware                                 | *KERNEL PARAM*  | nomodeset                                         |
+| nouveau.modeset                               | Allows kernel from loading video driver                                                        | *BIT*           | 0, **1**                                          |
+| pci                                           | Kernel PCI config                                                                              | *KERNEL PARAM*  | noaer                                             |
+| rd.udev.log_priority                          | Set log level for Udev                                                                         | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
+| <s>snd_hda_intel.dmic_detect</s> (DEPRECATED) | <s>Enables integrated microphone detection to force audio</s>                                  | <s>*BIT*</s>    | <s>0, **1**</s>                                   |
+| snd_intel_dspcfg.dsp_driver                   | Intel DSP driver configuration                                                                 | *BIT*           | 0, <u>1</u>, 2, <u>3</u>                          |
+| systemd.show_status                           | Control the display of systemd service status messages during the boot process                 | *KERNEL PARAM*  | **yes**, no, <u>auto</u>                          |
+| video.use_native_backlight                    | Similar to `acpi_backlight=native`                                                             | *CONFIGURATION* | **0**, 1                                          |
 
