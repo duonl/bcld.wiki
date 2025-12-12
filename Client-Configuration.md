@@ -43,6 +43,8 @@
 | bcld.display.resolution   | Resolution           | *RESOLUTION* | 1280x1024, 1368x768, 1600×900, 1920x1080                                                                         |
 | bcld.display.rotate       | Rotation             | *STRING*     | left, right, **normal**, inverted                                                                                |
 | bcld.display.scale_factor | Scaling              | *PERCENTAGE* | 10 - 200, **100**                                                                                                |
+| bcld.display.screensaver  | Screensaver timeout  | *MINUTES*    | 0 - 60                                                                                                           |
+
 
 ### AUDIO
 
