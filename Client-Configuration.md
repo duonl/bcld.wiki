@@ -45,6 +45,7 @@
 | bcld.display.scale_factor | Scaling              | *PERCENTAGE* | 10 - 200, **100**                                                                                                |
 | bcld.display.screensaver  | Screensaver timeout  | *MINUTES*    | 0 - 60                                                                                                           |
 
+> Setting `bcld.display.screensaver` to `0` will disable it entirely
 
 ### AUDIO
 
