@@ -13,7 +13,8 @@
 
 | PARAMETER             | EXPLANATION          | TYPE                     | VOORBEELD / DEFAULT                         |
 | --------------------- | -------------------- |:------------------------:| ------------------------------------------- |
-| bcld.afname.mouse     | Bigger mouse cursor  | *BIT*                    | **0**, 1                                    |
+| bcld.afname.big_mouse | Bigger mouse cursor  | *BIT*                    | **0**, 1                                    |
+| bcld.afname.left_mouse| Swap mouse buttons   | *BIT*                    | **0**, 1                                    |
 | bcld.afname.url       | Web site target      | *URL*                    | https://www.google.com/                     |
 | bcld.afname.verbose   | Increase verbosity   | *BIT*                    | **0**, 1                                    |
 
