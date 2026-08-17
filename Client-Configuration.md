@@ -11,7 +11,7 @@
 
 ### GENERAL
 
-| PARAMETER             | EXPLANATION          | TYPE                     | VOORBEELD / DEFAULT                         |
+| PARAMETER             | EXPLANATION          | TYPE                     | EXAMPLE / DEFAULT                           |
 | --------------------- | -------------------- |:------------------------:| ------------------------------------------- |
 | bcld.afname.big_mouse | Bigger mouse cursor  | *BIT*                    | **0**, 1                                    |
 | bcld.afname.left_mouse| Swap mouse buttons   | *BIT*                    | **0**, 1                                    |
