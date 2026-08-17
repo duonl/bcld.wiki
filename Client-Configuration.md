@@ -20,7 +20,7 @@
 
 ### CLIENT
 
-| PARAMETER             | EXPLANATION          | TYPE                     | VOORBEELD / DEFAULT                         |
+| PARAMETER             | EXPLANATION          | TYPE                     | EXAMPLE / DEFAULT                           |
 | --------------------- | -------------------- |:------------------------:| ------------------------------------------- |
 | bcld.client.restart*  | Restart BCLD client  | *TIME (24h)*, *+MINUTES* | 15:30, 02:00, +180, +300                    |
 | bcld.client.shutdown* | Shutdown BCLD client | *TIME (24h)*, *+MINUTES* | 15:30, 02:00, +180, +300                    |
@@ -37,7 +37,7 @@
 
 ### DISPLAY
 
-| PARAMETER                 | EXPLANATION          | TYPE         | VOORBEELD / DEFAULT                                                                                              |
+| PARAMETER                 | EXPLANATION          | TYPE         | EXAMPLE / DEFAULT                                                                                              |
 | ------------------------- | -------------------- |:------------:| ---------------------------------------------------------------------------------------------------------------- |
 | bcld.display.brightness   | Brightness           | *PERCENTAGE* | 10 - **100**                                                                                                     |
 | bcld.display.preset       | Dimensional presets: | *PRESET*     | - 4K (UHDTV met HDPI)<br/> - 1080p (Full HD)<br/> - HD+ (1600×900)<br/> - 768p (1368x768)<br/> - XGA (1280x1024) |
@@ -50,7 +50,7 @@
 
 ### AUDIO
 
-| PARAMETER                        | EXPLANATION                 | TYPE           | VOORBEELD / DEFAULT |
+| PARAMETER                        | EXPLANATION                 | TYPE           | EXAMPLE / DEFAULT   |
 | -------------------------------- | --------------------------- |:--------------:| ------------------- |
 | bcld.audio.alsa_port             | Port Name                   | *PERCENTAGE*   | 10 - **100**        |
 | bcld.audio.alsa_sink             | Sink Name                   | *PERCENTAGE*   | 10 - **150**        |
@@ -64,10 +64,10 @@
 
 ### NETWORK
 
-| PARAMETER              | EXPLANATION                      | TYPE                    | VOORBEELD / DEFAULT          |
+| PARAMETER              | EXPLANATION                      | TYPE                    | EXAMPLE / DEFAULT            |
 | ---------------------- | -------------------------------- |:-----------------------:| ---------------------------- |
 | bcld.default.interface | Standard network adapter         | *INTERFACE*             | enp0s1                       |
-| bcld.network.check   | Test afname URL     | *BIT* | 0, **1**                |
+| bcld.network.check     | Test afname URL                  | *BIT*                   | 0, **1**                     |
 | bcld.wifi.eap.auth     | Wi-Fi EAP authentication method  | *AUTHENTICATION METHOD* | mschap, **mschapv2**         |
 | bcld.wifi.eap.method   | Wi-Fi EAP method                 | *EAP METHOD*            | tls, ttls                    |
 | bcld.wifi.eap.user     | Wi-Fi user (with domain) for EAP | *BASE64 USER[@DOMAIN]*  | john, john@school.edu        |
@@ -92,7 +92,7 @@
 | i915.enable_psr                               | Disable Panel Self Refresh on i915 systems (like HP)                                           | *BIT*           | 0, **1**                                          |
 | ip                                            | IP kernel autoconfiguration.<br/>On by default.<br/>                                           | *KERNEL PARAM*  | none, off, <u>dhcp</u>, any                       |
 | ipv6.disable                                  | Disable IPv6 networking                                                                        | *BIT*           | **0**, 1                                          |
-| intel_iommu                                   | Disables Input-Output Memory Management Unit only on the integrated GPU to fix hardware issues | *KERNEL PARAM*  | igfx_off                                          |
+| intel_iommu                                   | Disables Input-Output Memory Management Unit only on the integrated GPU to fix hardware issues | *KERNEL PARAM*  | igfx_off                                   |
 | intremap                                      | Disabled interrupt remapping and might fix a hanging boot                                      | *KERNEL PARAM*  | nosid                                             |
 | loglevel                                      | Set the log level manually                                                                     | *LOG LEVEL*     | 0, 1, 2, <u>3</u>, **4**, 5, 6, 7                 |
 | noapic                                        | Disables Advanced Programmable Interrupt Controller and might fix a hanging boot               | KERNEL PARAM    | ~                                                 |
