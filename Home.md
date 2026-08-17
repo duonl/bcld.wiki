@@ -10,8 +10,8 @@ Most of the technical descriptions are already available in the [BCLD README](ht
 |            | Minimum   | Recommended |
 | ----------:|:---------:|:-----------:|
 | **CPU**    | Dual Core | Quad Core   |
-| **Memory** | 4GB       | 8GB         |
-| **USB**    | 2GB       | 2GB         |
+| **Memory** | 6GB       | 8GB         |
+| **USB**    | 4GB       | 4GB         |
 
 > Vendorless BCLD is not officially supported on Apple Mac devices!
 
