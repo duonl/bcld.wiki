@@ -82,7 +82,7 @@
 * These parameters will always work, on any linux system.
 * They may be able to fix or prevent some issues while using BCLD.
 
-| PARAMETER                                     | EXPLANATION                                                                                    | TYPE            | VOORBEELD / DEFAULT                               |
+| PARAMETER                                     | EXPLANATION                                                                                    | TYPE            | EXAMPLE / DEFAULT                               |
 | --------------------------------------------- | ---------------------------------------------------------------------------------------------- |:---------------:| ------------------------------------------------- |
 | acpi                                          | Advanced Configuration and Power Interface                                                     | *SWITCH*        | **on**, off, noirq                                |
 | acpi_backlight                                | Advanced Configuration and Power Interface (ACPI) backlight control                            | *KERNEL PARAM*  | **native**, <u>vendor</u>, vendor_xbacklight_+100 |
