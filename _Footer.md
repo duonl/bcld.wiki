@@ -1,4 +1,4 @@
-Copyright © 2025 Quintor B.V.
+Copyright © 2026 Quintor B.V.
 
 BCLD is licensed under the EUPL, Version 1.2 or 
 – as soon they will be approved by the European Commission -
