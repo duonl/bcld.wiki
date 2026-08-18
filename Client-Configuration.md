@@ -5,7 +5,7 @@
 * This file can be used to configure BCLD.
 * Below is a set of BCLD and kernel parameters which may be useful for your system.
 
-> The client can also be configured using our [Online Configurator](https://bcld-config.apps.facet.onl/#/) (only in Dutch).
+> The client may also be configured using our [Online Configurator](https://bcld-config.apps.facet.onl/#/) (only in Dutch)
 
 ## BCLD Parameters
 * BCLD Parameters are custom made for BCLD, often because they are very popular settings.
