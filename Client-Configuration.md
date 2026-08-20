@@ -52,17 +52,17 @@
 
 ### AUDIO
 
-| PARAMETER                        | EXPLANATION                 | TYPE           | EXAMPLE / DEFAULT   |
-| -------------------------------- | --------------------------- |:--------------:| ------------------- |
-| bcld.audio.alsa_port             | Port Name                   | *PERCENTAGE*   | 10 - **100**        |
-| bcld.audio.alsa_sink             | Sink Name                   | *PERCENTAGE*   | 10 - **150**        |
-| bcld.audio.default_playback_vol  | Output Volume               | *PERCENTAGE*   | 10 - 250, **100**   |
-| bcld.audio.default_recording_vol | Recording Volume            | *PERCENTAGE*   | 10 - **150**        |
-| bcld.audio.default_sink          | Default audio output device | *DEVICE INDEX* | 1, 2, ...           |
-| bcld.audio.default_source        | Default audio input device  | *DEVICE INDEX* | 1, 2, ...           |
-| bcld.audio.restore               | Set ALSA Restore            | *BIT*          | **0**, 1            |
-| bcld.audio.sound_check           | Enable BCLD Sound Check     | *BIT*          | **0**, 1            |
-| bcld.audio.use_combined_sink     | Combined audio devices      | *BIT*          | **0**, 1            |
+| PARAMETER                        | EXPLANATION                 | TYPE           | EXAMPLE / DEFAULT                               |
+| -------------------------------- | --------------------------- |:--------------:| ----------------------------------------------- |
+| bcld.audio.alsa_port             | Port Name                   | *ALSA PORT*    | alsa_output.pci-0000_00_1f.3.analog-stereo      |
+| bcld.audio.alsa_sink             | Sink Name                   | *ALSA SINK*    | analog-output-headphones                        |
+| bcld.audio.default_playback_vol  | Output Volume               | *PERCENTAGE*   | 10 - 250, **100**                               |
+| bcld.audio.default_recording_vol | Recording Volume            | *PERCENTAGE*   | 10 - **150**                                    |
+| bcld.audio.default_sink          | Default audio output device | *DEVICE INDEX* | 1, 2, ...                                       |
+| bcld.audio.default_source        | Default audio input device  | *DEVICE INDEX* | 1, 2, ...                                       |
+| bcld.audio.restore               | Set ALSA Restore            | *BIT*          | **0**, 1                                        |
+| bcld.audio.sound_check           | Enable BCLD Sound Check     | *BIT*          | **0**, 1                                        |
+| bcld.audio.use_combined_sink     | Combined audio devices      | *BIT*          | **0**, 1                                        |
 
 ### NETWORK
 
