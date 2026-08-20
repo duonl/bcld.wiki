@@ -109,4 +109,4 @@
 | systemd.show_status                           | Control the display of systemd service status messages during the boot process                 | *KERNEL PARAM*  | **yes**, no, <u>auto</u>                          |
 | video.use_native_backlight                    | Similar to `acpi_backlight=native`                                                             | *CONFIGURATION* | **0**, 1                                          |
 
-> CAUTION: `acpi_osi` might actually break the system entirely
+> CAUTION: `acpi_osi=!` might actually break the system entirely!
